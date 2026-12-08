@@ -1,0 +1,14 @@
+{
+ "repo": "dahahe1/endroll",
+ "home": "82dceaeaf911d5622d555e88783670537a6bbe60",
+ "entry": "https://cdn.jsdelivr.net/gh/dahahe1/endroll@82dceaeaf911d5622d555e88783670537a6bbe60/index.html",
+ "shards": {
+  "s00": "82dceaeaf911d5622d555e88783670537a6bbe60",
+  "s01": "9a3a169629fa490a1db7429463182032370d72de",
+  "s02": "193c466ef3ba18f2ca04594e7e8f2edbb96ab6b6",
+  "s03": "e0c175ae9031534728543b9753d871d4bac1d39c",
+  "s04": "203af2ad06b9008dacc55f7f297eee2e2cdaaf5c"
+ },
+ "bytes": 135529563,
+ "plan": "1357d554e08c68e8ed3bc87afc739e4d8505719d38c6f39856eea500729651b0"
+}
