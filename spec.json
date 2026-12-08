@@ -1,0 +1,7 @@
+{
+  "repo": "dahahe1/endroll",
+  "tagPrefix": "s",
+  "sources": [ { "github": "MakerBurns/ENDROLL-Web-Player", "ref": "9866d4281d21b4b079011f1910108659117b8b50" } ],
+  "pages": ["index.html"],
+  "home": ["^index[.]js$", "^controls[.]txt$", "^README[.]md$"]
+}
